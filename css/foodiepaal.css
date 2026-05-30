@@ -1,0 +1,89 @@
+/* ===========================
+   CASE STUDY PAGE
+=========================== */
+.case-hero {
+  padding: 120px 0 60px;
+  text-align: center;
+}
+
+.case-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--deep-blue);
+}
+
+.case-subtitle {
+  font-size: 20px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.case-hero-img {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.case-section {
+  padding: 80px 0;
+}
+
+.case-heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--terracotta);
+  margin-bottom: 20px;
+}
+
+.case-text {
+  font-size: 18px;
+  color: #444;
+  max-width: 800px;
+  margin-bottom: 30px;
+}
+
+.case-list li {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.case-img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+/* ===========================
+   CASE STUDY GRID CARDS
+=========================== */
+
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.case-card {
+  width: 100%;
+  height: 400px;
+  background: #d8ba8db0;
+  padding: 6px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  overflow: hidden;
+}
+
+.case-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.case-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
