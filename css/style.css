@@ -83,10 +83,22 @@ body {
   margin-bottom: 40px;
 }
 
+.hero-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.hero-actions .btn-primary {
+  width: 210px;
+  text-align: center;
+  white-space: nowrap;
+}
+
 .btn-primary {
   display: inline-block;
   padding: 14px 32px;
   background: var(--terracotta);
+  border: none;
   color: white;
   border-radius: 50px;
   font-size: 18px;
@@ -223,8 +235,11 @@ body {
 }
 
 .about-desc {
+  position: relative;
+  z-index: 2;
   font-size: 18px;
   color: #444;
+  margin-top: 20px;
   margin-bottom: 20px;
   max-width: 600px;
 }
@@ -240,6 +255,8 @@ body {
   position: relative;
   width: 360px;
   height: 360px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .about-photo {
@@ -255,7 +272,7 @@ body {
 .about-blob {
   position: absolute;
   top: -20px;
-  right: -20px;
+  right: 30px;
   width: 480px;
   height: 580px;
   background: var(--teal);
@@ -269,7 +286,7 @@ body {
 =========================== */
 .work {
   padding: 120px 0;
-  background: #ffffff;
+  background: #f5f5f5;
 }
 
 .project-grid {
@@ -403,7 +420,7 @@ body {
 .skill-bar {
   width: 100%;
   height: 12px;
-  background: #e6e6e6;
+  background: var(--teal);
   border-radius: 10px;
   overflow: hidden;
 }
@@ -412,7 +429,6 @@ body {
   height: 100%;
   background: var(--terracotta);
   border-radius: 10px;
-  animation: growBar 1.5s ease-out forwards;
 }
 
 /* Progress bar animation */
@@ -521,8 +537,8 @@ body {
    FOOTER
 =========================== */
 .footer {
-  background: linear-gradient(135deg, var(--deep-blue), #0f1a28);
-  padding: 60px 0 30px;
+  background: linear-gradient(135deg, var(--deep-blue), #6b99d4);
+  padding: 60px 120px 30px;
   color: white;
   margin-top: 120px;
   border-top: 4px solid var(--terracotta);
@@ -534,14 +550,22 @@ body {
   padding: 0 40px;
 
   display: flex;
+  flex-direction: row;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 40px;
+  gap: 80px;
+  text-align: left;
 }
 
 /* LEFT */
 .footer-left {
-  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+.footer-role {
+  margin-bottom: 20px;
 }
 
 .footer-name {
@@ -556,14 +580,8 @@ body {
 }
 
 /* MIDDLE */
-.footer-middle {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
 
-.footer-middle a {
+.footer-links a {
   color: white;
   text-decoration: none;
   font-size: 16px;
@@ -571,27 +589,38 @@ body {
   transition: 0.3s ease;
 }
 
-.footer-middle a:hover {
+.footer-links a:hover {
   opacity: 1;
   color: var(--mustard);
 }
 
 /* RIGHT */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
 .footer-right {
-  flex: 1;
   display: flex;
   justify-content: flex-end;
+}
+.social-icons {
+  display: flex;
   gap: 20px;
+  flex-direction: row;
+  margin-left: 0;
 }
 
-.footer-right img {
+.social-icons img {
   width: 26px;
+  height: 26px;
   filter: brightness(0) invert(1);
   opacity: 0.8;
   transition: 0.3s ease;
 }
 
-.footer-right img:hover {
+.social-icons img:hover {
   opacity: 1;
   transform: translateY(-4px);
 }
@@ -739,6 +768,11 @@ body {
   }
 
   /* HERO */
+  .hero {
+    padding-top: 0;
+    margin-top: -140px;
+  }
+
   .hero-inner {
     flex-direction: column-reverse;
     text-align: center;
@@ -753,20 +787,52 @@ body {
     font-size: 22px;
   }
 
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
   .hero-photo-wrapper {
     width: 260px;
     height: 260px;
   }
 
+  .hero-blob {
+    top: -15px;
+    left: 130px;
+    right: auto;
+    width: 320px;
+    height: 280px;
+  }
+
   /* ABOUT */
+  .about {
+    padding-bottom: 0;
+  }
+
+  .work {
+    padding-top: 30px;
+  }
+
   .about-inner {
     flex-direction: column;
     text-align: center;
   }
 
+  .about-text .section-title {
+    transform: translateY(-20px);
+  }
+
   .about-photo-wrapper {
     width: 260px;
     height: 260px;
+  }
+
+  .about-blob {
+    top: -15px;
+    right: 35px;
+    width: 300px;
+    height: 340px;
   }
 
   /* EXPERIENCE */
@@ -783,18 +849,34 @@ body {
     grid-template-columns: 1fr;
   }
 
+  .work {
+    padding-bottom: 0;
+  }
+
   /* EDUCATION + SKILLS */
+  .education-skills {
+    padding-top: 120px;
+  }
+
   .edu-skill-grid {
     grid-template-columns: 1fr;
   }
 
   /* CONTACT */
+  .contact {
+    padding-top: 60px;
+  }
+
   .contact-grid {
     grid-template-columns: 1fr;
   }
 
   .contact-side {
     text-align: center;
+  }
+
+  .contact-info p {
+    color: #000000;
   }
 
   .contact-blob {
@@ -811,8 +893,17 @@ body {
     gap: 30px;
   }
 
+  .footer-left {
+    text-align: center;
+  }
+
   .footer-right {
     justify-content: center;
+    width: 100%;
+  }
+
+  .footer-links {
+    align-items: center;
   }
 }
 
